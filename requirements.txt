@@ -1,0 +1,16 @@
+# Core Scientific & ML
+numpy>=1.24.0,<2.0.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+joblib>=1.3.0
+
+# Computer Vision & Landmark Extraction
+opencv-python>=4.8.0
+mediapipe>=0.10.14
+
+# User Interface & Config
+customtkinter>=5.2.0
+pyyaml>=6.0.1
+
+# Quality Assurance & Testing
+pytest>=7.4.0

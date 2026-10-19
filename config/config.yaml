@@ -1,0 +1,53 @@
+camera:
+  index: 0
+  width: 640
+  height: 480
+  fps: 30
+  backend: "AVFOUNDATION" # Recommended for macOS
+
+mediapipe:
+  max_num_hands: 2
+  min_detection_confidence: 0.7
+  min_tracking_confidence: 0.5
+
+recognition:
+  model_path: "models/sign_classifier.joblib"
+  label_encoder_path: "models/label_encoder.joblib"
+  confident_threshold: 0.85
+  uncertain_threshold: 0.60
+  smoothing_window_size: 7
+  debounce_frames: 5
+
+phrasebook:
+  path: "data/phrases.json"
+
+corrections:
+  log_path: "data/corrections/correction_logs.jsonl"
+
+vocabulary:
+  greetings:
+    - "Hello"
+    - "Namaste"
+    - "Thank You"
+    - "Please"
+    - "Welcome"
+    - "Good Morning"
+  needs:
+    - "Water"
+    - "Food"
+    - "Medicine"
+    - "Doctor"
+    - "Washroom"
+    - "Help"
+  state:
+    - "Yes"
+    - "No"
+    - "Fine"
+    - "Pain"
+    - "Wait"
+    - "Understand"
+  emergency:
+    - "Emergency"
+    - "Call"
+    - "Danger"
+    - "Stop"
